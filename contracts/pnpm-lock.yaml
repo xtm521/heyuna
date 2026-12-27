@@ -26,8 +26,8 @@ importers:
         specifier: 10.1.3
         version: 10.1.3
       '@ethereumjs/common':
-        specifier: 10.1.3
-        version: 10.1.3
+        specifier: 10.2.0
+        version: 10.2.0
       '@ethereumjs/tx':
         specifier: 10.1.3
         version: 10.1.3
@@ -57,8 +57,9 @@ packages:
     resolution: {integrity: sha512-6c0U1T1VMv44l7WXL6RWDiP26o/Cv53Z+9C07+5WJHNrYM7S2S/DsOCVog95Hhh0E9KCRjoCu3bzSsxQynu8Og==}
     engines: {node: '>=20'}
 
-  '@ethereumjs/common@10.1.3':
-    resolution: {integrity: sha512-ECWwbc4s8Ji7U0mkfZP6gIDy1FxXe0ZyVOTt0adkztPQRzX2DbH2ul7a83DSS8qYAiG6//vVXMkP60TyYOnv8Q==}
+  '@ethereumjs/common@10.2.0':
+    resolution: {integrity: sha512-VXFAQdQem25sQbaIMpfFPqay8FRYQJoRnekpKIsSrN3mLDtTAt7L+PRttmNmxffwwp8QO8OOLeJfCw2VHuJ2jw==}
+    engines: {node: '>=22'}
 
   '@ethereumjs/common@3.2.0':
     resolution: {integrity: sha512-pksvzI0VyLgmuEF2FA/JR/4/y6hcPq8OUail3/AvycBaW1d5VSauOZzqGvJ3RTmR4MU35lWE8KseKOsEhrFRBA==}
@@ -74,6 +75,11 @@ packages:
   '@ethereumjs/rlp@10.1.3':
     resolution: {integrity: sha512-d795YWkN6O8EJh/PgJ2zZKCdBMl8OlqkuVQESoidH666gaFtUuJ01jDtiuqfyOqTNcTdGhHi8LkQv1WEZzvZZw==}
     engines: {node: '>=20'}
+    hasBin: true
+
+  '@ethereumjs/rlp@10.2.0':
+    resolution: {integrity: sha512-32OQHyAxYg3/MepqppKycSoSZfbtwYtjTQk5yF2XCuEioD6IdvjBxvvpcXZFhYdNLc2wCfzOPtNqJogf0xA5KQ==}
+    engines: {node: '>=22'}
     hasBin: true
 
   '@ethereumjs/rlp@4.0.1':
@@ -95,6 +101,10 @@ packages:
   '@ethereumjs/util@10.1.3':
     resolution: {integrity: sha512-PhezOVe4DFaC+QLIsnK/tiOaXjpjS2F9AH4Ez0EfWevFw9NWNSg95l7I0dWuHF0B7v9odm2Ijqwo0EnARXtUmA==}
     engines: {node: '>=20'}
+
+  '@ethereumjs/util@10.2.0':
+    resolution: {integrity: sha512-o/WcmOirz3zKZhfKjt5t0iQ2GbvxTLF5AlHgXowaxzC34myMvX9fvTVjGD5hR/L2nWWKSqc+cREmk3ko1/EZVA==}
+    engines: {node: '>=22'}
 
   '@ethereumjs/util@8.1.0':
     resolution: {integrity: sha512-zQ0IqbdX8FZ9aw11vP+dZkKDkS+kgIvQPHnSAXzP9pLu+Rfu3D3XEeLbicvoXJTYnhZiPmsZUxgdzXwNKxRPbA==}
@@ -317,7 +327,7 @@ snapshots:
 
   '@ethereumjs/block@10.1.3':
     dependencies:
-      '@ethereumjs/common': 10.1.3
+      '@ethereumjs/common': 10.2.0
       '@ethereumjs/mpt': 10.1.3
       '@ethereumjs/rlp': 10.1.3
       '@ethereumjs/tx': 10.1.3
@@ -327,9 +337,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@ethereumjs/common@10.1.3':
+  '@ethereumjs/common@10.2.0':
     dependencies:
-      '@ethereumjs/util': 10.1.3
+      '@ethereumjs/util': 10.2.0
       eventemitter3: 5.0.4
 
   '@ethereumjs/common@3.2.0':
@@ -339,7 +349,7 @@ snapshots:
 
   '@ethereumjs/evm@10.1.3':
     dependencies:
-      '@ethereumjs/common': 10.1.3
+      '@ethereumjs/common': 10.2.0
       '@ethereumjs/statemanager': 10.1.3
       '@ethereumjs/util': 10.1.3
       '@noble/curves': 2.4.0
@@ -361,12 +371,14 @@ snapshots:
 
   '@ethereumjs/rlp@10.1.3': {}
 
+  '@ethereumjs/rlp@10.2.0': {}
+
   '@ethereumjs/rlp@4.0.1': {}
 
   '@ethereumjs/statemanager@10.1.3':
     dependencies:
       '@ethereumjs/binarytree': 10.1.3
-      '@ethereumjs/common': 10.1.3
+      '@ethereumjs/common': 10.2.0
       '@ethereumjs/mpt': 10.1.3
       '@ethereumjs/rlp': 10.1.3
       '@ethereumjs/util': 10.1.3
@@ -379,7 +391,7 @@ snapshots:
 
   '@ethereumjs/tx@10.1.3':
     dependencies:
-      '@ethereumjs/common': 10.1.3
+      '@ethereumjs/common': 10.2.0
       '@ethereumjs/rlp': 10.1.3
       '@ethereumjs/util': 10.1.3
       '@noble/curves': 2.4.0
@@ -398,6 +410,12 @@ snapshots:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
 
+  '@ethereumjs/util@10.2.0':
+    dependencies:
+      '@ethereumjs/rlp': 10.2.0
+      '@noble/curves': 2.4.0
+      '@noble/hashes': 2.4.0
+
   '@ethereumjs/util@8.1.0':
     dependencies:
       '@ethereumjs/rlp': 4.0.1
@@ -407,7 +425,7 @@ snapshots:
   '@ethereumjs/vm@10.1.3':
     dependencies:
       '@ethereumjs/block': 10.1.3
-      '@ethereumjs/common': 10.1.3
+      '@ethereumjs/common': 10.2.0
       '@ethereumjs/evm': 10.1.3
       '@ethereumjs/mpt': 10.1.3
       '@ethereumjs/rlp': 10.1.3
